@@ -77,7 +77,7 @@ msfconsole -q -x "use exploit/multi/handler; set payload windows/x64/shell_rever
 **Post-Exploitation Verification:**
 Running `whoami` and `ipconfig` inside the C2 shell confirmed full user-level command execution under `desktop-otc250v\socuser` on the `192.168.100.20` interface.
 
-![Reverse Shell C2](screenshots/04-reverse-shell-c2.jpg)
+![Reverse Shell C2](screenshots/04-reverse-shell-c2.png)
 
 ---
 
